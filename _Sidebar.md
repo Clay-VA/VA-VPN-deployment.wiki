@@ -1,3 +1,3 @@
-This is a sidebar.
-
-Hello!
+**PM**: Han Solo
+**IM**: Chewy
+**PgM**: Michael Scott
